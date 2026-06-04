@@ -1,0 +1,25 @@
+{
+  "line": {
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "series": [
+      { "name": "Revenue 2025", "data": [120, 145, 158, 172, 195, 210, 228, 245, 260, 278, 295, 310] },
+      { "name": "Revenue 2024", "data": [95, 110, 125, 138, 150, 165, 178, 190, 205, 220, 235, 250] }
+    ]
+  },
+  "bar": {
+    "labels": ["Technology", "Healthcare", "Finance", "Education", "Retail", "Energy"],
+    "series": [
+      { "name": "Revenue", "data": [450, 380, 420, 290, 340, 310] },
+      { "name": "Cost", "data": [280, 220, 260, 180, 200, 190] }
+    ]
+  },
+  "pie": {
+    "items": [
+      { "name": "Technology", "value": 35 },
+      { "name": "Healthcare", "value": 25 },
+      { "name": "Finance", "value": 20 },
+      { "name": "Education", "value": 12 },
+      { "name": "Others", "value": 8 }
+    ]
+  }
+}

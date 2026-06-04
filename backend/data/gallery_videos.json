@@ -1,0 +1,8 @@
+[
+  { "id": "vid-1", "title": "AI Model Training Timelapse", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "3:24", "description": "Full training process visualization from data loading to model convergence" },
+  { "id": "vid-2", "title": "Real-time Data Streaming Demo", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "5:12", "description": "Demonstration of real-time data ingestion and streaming analytics pipeline" },
+  { "id": "vid-3", "title": "Dashboard Interaction Tutorial", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "8:47", "description": "Step-by-step tutorial on using the interactive data dashboard features" },
+  { "id": "vid-4", "title": "API Integration Walkthrough", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "12:05", "description": "Complete walkthrough of integrating AI APIs into existing applications" },
+  { "id": "vid-5", "title": "Performance Optimization Guide", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "6:33", "description": "Techniques for optimizing model inference and reducing latency" },
+  { "id": "vid-6", "title": "Data Security Best Practices", "url": "/api/videos/demo.mp4", "thumbnail": "", "duration": "4:58", "description": "Overview of security best practices for AI-powered data applications" }
+]

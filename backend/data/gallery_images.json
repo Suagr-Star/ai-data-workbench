@@ -1,0 +1,10 @@
+[
+  { "id": "img-1", "title": "Neural Network Architecture", "url": "/api/images/neural-net.svg", "thumbnail": "/api/images/neural-net.svg", "description": "Visualization of a deep neural network with multiple hidden layers", "width": 800, "height": 600 },
+  { "id": "img-2", "title": "Data Distribution Heatmap", "url": "/api/images/heatmap.svg", "thumbnail": "/api/images/heatmap.svg", "description": "Heatmap showing feature correlations across the dataset", "width": 800, "height": 600 },
+  { "id": "img-3", "title": "Training Loss Curve", "url": "/api/images/loss-curve.svg", "thumbnail": "/api/images/loss-curve.svg", "description": "Training and validation loss over 100 epochs", "width": 800, "height": 500 },
+  { "id": "img-4", "title": "Confusion Matrix", "url": "/api/images/confusion-matrix.svg", "thumbnail": "/api/images/confusion-matrix.svg", "description": "Multi-class confusion matrix for classification results", "width": 700, "height": 600 },
+  { "id": "img-5", "title": "PCA Projection", "url": "/api/images/pca.svg", "thumbnail": "/api/images/pca.svg", "description": "2D PCA projection of high-dimensional feature embeddings", "width": 800, "height": 600 },
+  { "id": "img-6", "title": "Attention Visualization", "url": "/api/images/attention.svg", "thumbnail": "/api/images/attention.svg", "description": "Multi-head attention weight visualization for a transformer model", "width": 900, "height": 600 },
+  { "id": "img-7", "title": "Data Pipeline Architecture", "url": "/api/images/pipeline.svg", "thumbnail": "/api/images/pipeline.svg", "description": "Diagram of the data processing and model training pipeline", "width": 1000, "height": 500 },
+  { "id": "img-8", "title": "Clustering Results", "url": "/api/images/clusters.svg", "thumbnail": "/api/images/clusters.svg", "description": "K-means clustering results with 5 clusters", "width": 800, "height": 600 }
+]
